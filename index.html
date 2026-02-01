@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>عداد بكالوريا 2026 - الجزائر</title>
+
+<link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/29/29302.png">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+:root{
+    --glass-bg: rgba(0,0,0,.35);
+    --glass-border: rgba(255,255,255,.2);
+    --accent:#0078d4;
+    --text:#fff;
+    --font:'Inter','Tajawal','Segoe UI',sans-serif;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+    font-family:var(--font);
+    color:var(--text);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    background:linear-gradient(-45deg,#23a6d5,#23d5ab,#6a11cb,#2575fc);
+    background-size:300% 300%;
+    animation:bg 25s ease infinite;
+}
+
+@keyframes bg{
+    0%{background-position:0% 50%}
+    50%{background-position:100% 50%}
+    100%{background-position:0% 50%}
+}
+
+.container{
+    width:90%;
+    max-width:900px;
+    margin:50px 0;
+}
+
+.glass-panel{
+    background:var(--glass-bg);
+    backdrop-filter:blur(20px);
+    border:1px solid var(--glass-border);
+    border-radius:20px;
+    padding:40px;
+    box-shadow:0 10px 35px rgba(0,0,0,.35);
+    margin-bottom:30px;
+}
+
+h1{text-align:center;font-size:2.4rem;margin-bottom:10px}
+.subtitle{text-align:center;opacity:.9}
+
+/* Countdown */
+.countdown-container{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+    margin:35px 0;
+}
+
+.countdown-item{
+    min-width:110px;
+    background:rgba(255,255,255,.08);
+    border:1px solid var(--glass-border);
+    border-radius:16px;
+    padding:18px 10px;
+    text-align:center;
+}
+
+.countdown-item span{
+    font-size:2.6rem;
+    font-weight:700;
+}
+
+.countdown-item label{
+    display:block;
+    margin-top:6px;
+    opacity:.8;
+}
+
+/* Share */
+.share-buttons{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.btn-share{
+    min-width:180px;
+    padding:12px 20px;
+    border-radius:12px;
+    color:#fff;
+    text-decoration:none;
+    font-weight:600;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    transition:.25s;
+}
+
+.btn-share:hover{transform:translateY(-3px);filter:brightness(1.1)}
+.btn-share:active{transform:scale(.96)}
+
+.whatsapp{background:#25D366}
+.facebook{background:#1877F2}
+.telegram{background:#0088cc}
+
+/* News */
+.news-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:15px;
+}
+
+.news-header h2{
+    font-size:1.4rem;
+}
+
+.news-header button{
+    background:none;
+    border:none;
+    color:var(--accent);
+    font-weight:600;
+    cursor:pointer;
+}
+
+.news-item{
+    background:rgba(255,255,255,.07);
+    border:1px solid var(--glass-border);
+    border-radius:14px;
+    padding:15px 18px;
+    margin-bottom:12px;
+    display:flex;
+    gap:10px;
+    align-items:flex-start;
+}
+
+.news-item i{
+    color:#ffd369;
+    margin-top:4px;
+}
+
+/* FAQ */
+.faq-section h2{
+    margin-bottom:5px;
+}
+
+.faq-subtitle{
+    opacity:.8;
+    margin-bottom:25px;
+}
+
+.faq-item{
+    background:rgba(255,255,255,.05);
+    border:1px solid var(--glass-border);
+    border-radius:14px;
+    overflow:hidden;
+    margin-bottom:15px;
+}
+
+.faq-question{
+    padding:15px 20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    cursor:pointer;
+    font-weight:600;
+}
+
+.faq-question i{transition:.3s}
+
+.faq-item.open .faq-question i{
+    transform:rotate(180deg);
+}
+
+.faq-answer{
+    max-height:0;
+    overflow:hidden;
+    transition:max-height .3s ease;
+    background:rgba(0,0,0,.15);
+}
+
+.faq-answer p{
+    padding:15px 20px;
+    line-height:1.7;
+}
+
+/* Responsive */
+@media(max-width:600px){
+    h1{font-size:1.8rem}
+    .countdown-item{min-width:80px}
+    .countdown-item span{font-size:1.5rem}
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<div class="glass-panel">
+    <h1>بكالوريا الجزائر 2026</h1>
+    <p class="subtitle">متبقي على موعد الانطلاق (15 جوان 2026)</p>
+
+    <div class="countdown-container" id="countdown">
+        <div class="countdown-item"><span id="days">00</span><label>يوم</label></div>
+        <div class="countdown-item"><span id="hours">00</span><label>ساعة</label></div>
+        <div class="countdown-item"><span id="minutes">00</span><label>دقيقة</label></div>
+        <div class="countdown-item"><span id="seconds">00</span><label>ثانية</label></div>
+    </div>
+
+    <div class="share-buttons">
+        <a id="shareWA" class="btn-share whatsapp"><i class="fab fa-whatsapp"></i> واتساب</a>
+        <a id="shareFB" class="btn-share facebook"><i class="fab fa-facebook"></i> فيسبوك</a>
+        <a id="shareTG" class="btn-share telegram"><i class="fab fa-telegram"></i> تيليغرام</a>
+    </div>
+</div>
+
+<div class="glass-panel">
+    <div class="news-header">
+        <h2><i class="fas fa-bullhorn"></i> أخبار مهمة</h2>
+        <button>عرض الكل</button>
+    </div>
+
+    <div class="news-item">
+        <i class="fas fa-circle-exclamation"></i>
+        <div>تحديد تاريخ امتحان البكالوريا 2026 رسميًا يوم 15 جوان.</div>
+    </div>
+
+    <div class="news-item">
+        <i class="fas fa-circle-exclamation"></i>
+        <div>الدورة الاستدراكية متوقعة خلال شهر سبتمبر للراسبين.</div>
+    </div>
+</div>
+
+<div class="glass-panel faq-section">
+    <h2>الأسئلة الشائعة حول البكالوريا 2026</h2>
+    <p class="faq-subtitle">إجابات على أهم الأسئلة التي تدور في ذهنك</p>
+
+    <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+            <span>ما هي المواد المطلوبة لامتحان البكالوريا؟</span>
+            <i class="fas fa-plus"></i>
+        </div>
+        <div class="faq-answer"><p>تختلف المواد حسب كل شعبة، ولكنها تشمل عموماً المواد الأساسية (مثل الرياضيات، العلوم، أو الفلسفة) بالإضافة إلى المواد المشتركة مثل اللغات والتربية الإسلامية والتاريخ والجغرافيا.</p></div>
+    </div>
+
+    <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+            <span>كيف يمكنني الاستعداد بشكل فعال للامتحان؟</span>
+            <i class="fas fa-plus"></i>
+        </div>
+        <div class="faq-answer"><p>الاستعداد الفعال يتطلب وضع جدول زمني للمراجعة، التركيز على فهم الدروس بدلاً من الحفظ فقط، حل مواضيع البكالوريا للسنوات السابقة، والحفاظ على صحة النوم والتغذية.</p></div>
+    </div>
+
+    <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+            <span>ما هي النسبة المطلوبة للنجاح في البكالوريا؟</span>
+            <i class="fas fa-plus"></i>
+        </div>
+        <div class="faq-answer"><p>النسبة المطلوبة للنجاح في امتحان البكالوريا هي 10/20 كحد أدنى، مع ضرورة الحصول على 5/20 على الأقل في كل مادة.</p></div>
+    </div>
+
+    <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+            <span>هل يمكن إعادة امتحان البكالوريا في حالة الرسوب؟</span>
+            <i class="fas fa-plus"></i>
+        </div>
+        <div class="faq-answer"><p>نعم، يمكن للطلاب الذين لم يحصلوا على النسبة المطلوبة إعادة الامتحان في الدورة الاستدراكية التي تقام عادة في شهر سبتمبر.</p></div>
+    </div>
+</div>
+
+</div>
+
+<script>
+const target=new Date("June 15, 2026 08:00:00").getTime();
+setInterval(()=>{
+    const now=new Date().getTime();
+    const d=target-now;
+    if(d<0){countdown.innerHTML="انطلق الامتحان، بالتوفيق!";return;}
+    days.textContent=Math.floor(d/(1000*60*60*24));
+    hours.textContent=Math.floor((d%(1000*60*60*24))/(1000*60*60));
+    minutes.textContent=Math.floor((d%(1000*60*60))/(1000*60));
+    seconds.textContent=Math.floor((d%(1000*60))/1000);
+},1000);
+
+function toggleFaq(el){
+    const item=el.parentElement;
+    const answer=el.nextElementSibling;
+    const icon=el.querySelector("i");
+    document.querySelectorAll(".faq-item").forEach(f=>{
+        if(f!==item){f.classList.remove("open");f.querySelector(".faq-answer").style.maxHeight=null;f.querySelector("i").classList.replace("fa-minus","fa-plus");}
+    });
+    item.classList.toggle("open");
+    if(item.classList.contains("open")){
+        answer.style.maxHeight=answer.scrollHeight+"px";
+        icon.classList.replace("fa-plus","fa-minus");
+    }else{
+        answer.style.maxHeight=null;
+        icon.classList.replace("fa-minus","fa-plus");
+    }
+}
+
+const url=encodeURIComponent(location.href);
+const text=encodeURIComponent("تابع العد التنازلي لبكالوريا 2026");
+shareWA.href=`https://wa.me/?text=${text}%20${url}`;
+shareFB.href=`https://www.facebook.com/sharer/sharer.php?u=${url}`;
+shareTG.href=`https://t.me/share/url?url=${url}&text=${text}`;
+</script>
+
+</body>
+</html>
